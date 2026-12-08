@@ -5,6 +5,9 @@
   "workspaces": [
     "apps/*"
   ],
+  "overrides": {
+    "ws": "^8.23.0"
+  },
   "scripts": {
     "start": "node scripts/start.js",
     "start:api": "node apps/api/src/server.js",
